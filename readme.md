@@ -1,8 +1,28 @@
-# Analisador de C++
------------------------------
+# Analisador e Interpretador de C++
+
 Alunas: Eduarda Barragan e Julia Pires.
 
 ## 1. Como rodar?
+
+Primeiro, execute o analisador para gerar o arquivo `.bytecode`:
+
+```bash
+python analisador.py testes/teste12.cpp
+```
+
+Depois, execute o interpretador usando o arquivo `.bytecode` gerado:
+
+```bash
+python interpretador.py testes/teste12.bytecode
+```
+
+Exemplo de saída:
+
+```bash
+10205151010
+```
+
+Também é possível executar outros testes com o analisador:
 
 ```bash
 python analisador.py testes/teste01.cpp
@@ -104,7 +124,7 @@ ___________________________________________________________________
 
 -----------------------------
 
-## 5. Subconjunto aceito pelo Analisador
+## 5. Subconjunto aceito pelo Analisador e Interpretador
 
 - #include <iostream>
 - Função main
@@ -117,6 +137,28 @@ ___________________________________________________________________
 - Blocos internos `{ }` com escopo próprio
 
 
-## 6. Limitações conhecidas
+## 6. Interpretador
+
+O interpretador executa o arquivo `.bytecode` gerado pelo analisador.
+
+Ele reconhece instruções como:
+
+- `fun nomeFuncao()`
+- `set escopo:variavel valor`
+- `out escopo:variavel`
+- `out_lit valor`
+- `sub nomeFuncao()`
+- `ret_val valor`
+- `ret`
+
+A execução começa pela função `main()`.
+
+As instruções de saída imprimem diretamente no terminal, simulando o comportamento de `std::cout` no código C++ analisado.
+
+## 7. Limitações conhecidas
 - Funções do tipo `int` sem `return` não são verificadas pelo analisador.
   Em C++ real isso causa comportamento indefinido em tempo de execução.
+
+- O interpretador executa apenas o bytecode gerado pelo analisador deste projeto.
+
+- A saída é impressa diretamente no terminal, sem adicionar quebras de linha automaticamente.
