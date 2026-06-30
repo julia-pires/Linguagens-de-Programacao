@@ -1,0 +1,9 @@
+fun mostrarNumero()
+  set mostrarNumero():a 10
+  out mostrarNumero():a
+  ret
+
+fun main()
+  sub mostrarNumero()
+  ret
+

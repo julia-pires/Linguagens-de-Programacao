@@ -1,0 +1,7 @@
+fun novaFuncao()
+  ret
+
+fun main()
+  sub novaFuncao()
+  ret
+

@@ -1,0 +1,7 @@
+fun main()
+  set main():a 20
+  set main()$b1:a 10
+  out main()$b1:a
+  out main():a
+  ret
+

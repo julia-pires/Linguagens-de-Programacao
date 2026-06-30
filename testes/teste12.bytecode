@@ -1,0 +1,26 @@
+fun exibir()
+  out exibir():a
+  out exibir():b
+  ret
+
+fun dobrar()
+  set dobrar():resultado a
+  ret_val dobrar():resultado
+  ret
+
+fun main()
+  set main():x 10
+  set main():y 20
+  set exibir():a x
+  set exibir():b y
+  sub exibir()
+  set dobrar():a x
+  set main():a dobrar()
+  set main()$b1:z 5
+  out main()$b1:z
+  set main()$b2:z 15
+  out main()$b2:z
+  out main():x
+  out main():a
+  ret
+

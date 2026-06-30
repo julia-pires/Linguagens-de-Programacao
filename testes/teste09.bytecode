@@ -1,0 +1,11 @@
+fun mostrarValor()
+  out mostrarValor():a
+  out mostrarValor():b
+  ret
+
+fun main()
+  set mostrarValor():a 3
+  set mostrarValor():b 5
+  sub mostrarValor()
+  ret
+

@@ -1,0 +1,9 @@
+fun novaFuncao()
+  set novaFuncao():a 2
+  ret_val novaFuncao():a
+  ret
+
+fun main()
+  sub novaFuncao()
+  ret
+

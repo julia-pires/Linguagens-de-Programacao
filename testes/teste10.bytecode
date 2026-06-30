@@ -1,0 +1,13 @@
+fun exibir()
+  out exibir():a
+  out exibir():b
+  ret
+
+fun main()
+  set main():x 3
+  set main():y 7
+  set exibir():a x
+  set exibir():b y
+  sub exibir()
+  ret
+

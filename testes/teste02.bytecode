@@ -1,0 +1,4 @@
+fun main()
+  set main():a 10
+  ret
+

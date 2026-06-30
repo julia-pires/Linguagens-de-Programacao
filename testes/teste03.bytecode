@@ -1,0 +1,5 @@
+fun main()
+  set main():a 10
+  out main():a
+  ret
+

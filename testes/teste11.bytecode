@@ -1,0 +1,10 @@
+fun novaFuncao()
+  set novaFuncao():b 8
+  ret_val novaFuncao():b
+  ret
+
+fun main()
+  set main():a novaFuncao()
+  out main():a
+  ret
+
